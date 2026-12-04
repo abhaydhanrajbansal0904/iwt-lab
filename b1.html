@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <style>
+            div{
+                height:100px;
+                width:100px;
+                background-color:pink;
+                border:2px solid green;
+                /*transform:rotateX(100deg);
+                transform:rotate3d(3,3,0,100deg);
+                transform:scale(2,3);
+                transform:skewX(600deg);
+                transform:translate(100px,300px);
+                margin-top:100px;
+                margin-left:100px;*/
+                transition-property:width;
+                transition-duration:5s;
+                transition-delay:2s;
+                transition-timing-function:ease-in;
+                
+            }
+            .child{
+                color:red;
+                width:100px;
+                height:100px;
+                background-color:aqua;
+            }
+            .parent{
+              color:blue;
+                width:100px;
+                height:100px;
+                background-color:grey;
+            }
+            div:hover{
+                width:500px;
+            }
+        </style>
+    </head>
+    <body>
+        <div>Box1</div>
+        <div class="parent">
+            <div class="child"> </div></div>
+    </body>
+</html>
